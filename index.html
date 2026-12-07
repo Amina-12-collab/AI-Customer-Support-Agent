@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f6f9ff">
+    <title>AI Support Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="#top" aria-label="AI Support home">
+            <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5 14.6 9.4 21.5 12l-6.9 2.6-2.6 6.9-2.6-6.9L2.5 12l6.9-2.6L12 2.5Z" fill="currentColor"/><circle cx="19" cy="5" r="1.3" fill="currentColor"/></svg></span>
+            <span>AI <strong>Support</strong></span>
+        </a>
+        <div class="topbar-title">Customer Support</div>
+        <div class="online-status"><i class="online-dot"></i>Online</div>
+    </header>
+
+    <main class="page" id="top">
+        <div class="support-layout">
+            <section class="robot-panel" aria-label="AI support assistant illustration">
+                <div class="illustration-glow"></div>
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span><span class="spark spark-three">✦</span>
+                <svg class="robot" viewBox="0 0 520 600" role="img" aria-label="Friendly blue and white AI support robot">
+                    <defs>
+                        <linearGradient id="head" x1=".12" y1=".05" x2=".9" y2=".95"><stop stop-color="#fff"/><stop offset=".52" stop-color="#f3f8ff"/><stop offset="1" stop-color="#c8d8ef"/></linearGradient>
+                        <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#233e67"/><stop offset="1" stop-color="#12294b"/></linearGradient>
+                        <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#72c9f4"/><stop offset=".48" stop-color="#438bdb"/><stop offset="1" stop-color="#2d5fba"/></linearGradient>
+                        <linearGradient id="body" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#fff"/><stop offset=".56" stop-color="#e8f1fc"/><stop offset="1" stop-color="#b7cbe5"/></linearGradient>
+                        <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8af1ff"/><stop offset="1" stop-color="#3ab7ea"/></linearGradient>
+                        <filter id="shadow" x="-.4" y="-.3" width="1.8" height="1.9"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#345c95" flood-opacity=".22"/></filter>
+                        <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                    </defs>
+                    <ellipse cx="260" cy="548" rx="131" ry="24" fill="#8bb7e8" opacity=".18"/>
+                    <g filter="url(#shadow)">
+                        <!-- antenna -->
+                        <path d="M260 93V69" stroke="#7a9fc9" stroke-width="12" stroke-linecap="round"/><circle cx="260" cy="58" r="18" fill="url(#cyan)"/><circle cx="254" cy="52" r="5" fill="#fff" opacity=".8"/>
+                        <!-- head shell -->
+                        <rect x="126" y="101" width="268" height="218" rx="91" fill="url(#head)" stroke="#c5d8f0" stroke-width="3"/>
+                        <path d="M151 174c8-53 46-78 109-78s101 25 109 78" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" opacity=".85"/>
+                        <!-- ear pieces -->
+                        <rect x="108" y="168" width="39" height="89" rx="18" fill="url(#blue)"/><rect x="373" y="168" width="39" height="89" rx="18" fill="url(#blue)"/><rect x="117" y="187" width="18" height="51" rx="9" fill="#a9eaff" opacity=".65"/><rect x="385" y="187" width="9" height="51" rx="4.5" fill="#a9eaff" opacity=".6"/>
+                        <!-- face screen -->
+                        <rect x="158" y="143" width="204" height="139" rx="58" fill="url(#face)" stroke="#b9cee9" stroke-width="5"/>
+                        <path d="M183 163c19-12 44-18 76-18" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".11"/>
+                        <g filter="url(#glow)" fill="url(#cyan)"><ellipse cx="216" cy="204" rx="12" ry="19"/><ellipse cx="304" cy="204" rx="12" ry="19"/></g>
+                        <path d="M222 240c13 17 63 17 76 0" fill="none" stroke="#8befff" stroke-width="7" stroke-linecap="round"/>
+                        <circle cx="216" cy="202" r="4" fill="#fff" opacity=".9"/><circle cx="304" cy="202" r="4" fill="#fff" opacity=".9"/>
+                        <!-- neck -->
+                        <path d="M229 306v25m62-25v25" stroke="#7798c2" stroke-width="18" stroke-linecap="round"/>
+                        <!-- torso -->
+                        <path d="M174 336c17-19 48-28 86-28s69 9 86 28l31 142c4 20-10 38-31 38H174c-21 0-35-18-31-38l31-142Z" fill="url(#body)" stroke="#c0d2e9" stroke-width="3"/>
+                        <path d="M186 349c18-15 42-22 74-22s56 7 74 22" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".85"/>
+                        <rect x="215" y="372" width="90" height="64" rx="24" fill="#e1effe" stroke="#c8dbf1" stroke-width="2"/>
+                        <path d="m260 383 7 18 18 7-18 7-7 18-7-18-18-7 18-7 7-18Z" fill="url(#blue)"/>
+                        <circle cx="260" cy="461" r="5" fill="#7b9ec9" opacity=".65"/><circle cx="240" cy="461" r="4" fill="#9cb5d5"/><circle cx="280" cy="461" r="4" fill="#9cb5d5"/>
+                        <!-- arms -->
+                        <path d="M167 365c-23 4-42 19-51 41l-23 61c-6 16 2 33 18 39 16 6 33-2 39-18l25-65" fill="url(#body)" stroke="#bdcfe7" stroke-width="3"/>
+                        <path d="m123 442-18 45" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+                        <path d="M353 365c23 4 42 19 51 41l23 61c6 16-2 33-18 39-16 6-33-2-39-18l-25-65" fill="url(#body)" stroke="#bdcfe7" stroke-width="3"/>
+                        <path d="m397 442 18 45" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+                        <circle cx="101" cy="511" r="15" fill="url(#blue)"/><circle cx="419" cy="511" r="15" fill="url(#blue)"/>
+                        <!-- waist accent -->
+                        <path d="M165 494h190" stroke="#8db3df" stroke-width="3" opacity=".55"/>
+                    </g>
+                </svg>
+            </section>
+
+            <section class="chat-panel" aria-label="AI customer support chat">
+                <div class="chat-header">
+                    <div class="chat-avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5 14.6 9.4 21.5 12l-6.9 2.6-2.6 6.9-2.6-6.9L2.5 12l6.9-2.6L12 2.5Z" fill="currentColor"/></svg></div>
+                    <div class="chat-title"><strong>AI Support Assistant</strong><span><i class="online-dot"></i>Online</span></div>
+                    <button class="new-chat-btn" id="newChatBtn" type="button" title="Start a new conversation"><span aria-hidden="true">＋</span><span>New chat</span></button>
+                    <button class="clear-btn" id="clearChatBtn" type="button" title="Clear conversation" aria-label="Clear conversation"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M10 11v6m4-6v6M6 7l1 13h10l1-13M9 7V4h6v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                </div>
+                <div class="chat-body">
+                    <div id="chatMessages" class="messages" aria-live="polite" aria-relevant="additions text">
+                        <div class="message bot">Hi there! 👋 I'm your AI support assistant. How can I help you today?</div>
+                    </div>
+                </div>
+                <div class="chat-composer">
+                    <div class="suggestions-label">QUICK SUPPORT</div>
+                    <div class="suggestions" aria-label="Quick support options">
+                        <button class="suggestion" type="button" data-prompt="Track my order"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7h11v10H3V7Zm11 3h4l3 3v4h-7v-7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="7" cy="18" r="2" fill="white" stroke="currentColor" stroke-width="1.5"/><circle cx="17" cy="18" r="2" fill="white" stroke="currentColor" stroke-width="1.5"/></svg><span>Track My Order</span></button>
+                        <button class="suggestion" type="button" data-prompt="I need help with billing and payments"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M3 9h18M7 14h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Billing &amp; Payments</span></button>
+                        <button class="suggestion" type="button" data-prompt="I need help with a product"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9L12 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m4.5 7.8 7.5 4.3 7.5-4.3M12 12.1V21" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Product Help</span></button>
+                        <button class="suggestion" type="button" data-prompt="I would like to talk to a support agent"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 13v-2a8 8 0 0 1 16 0v2M4 13H3v4h4v-4H4Zm16 0h1v4h-4v-4h3ZM17 19c-1 1.2-2.7 2-5 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Talk to an Agent</span></button>
+                    </div>
+                    <div class="input-box">
+                        <input type="text" id="messageInput" placeholder="Type your message..." autocomplete="off" aria-label="Your message">
+                        <button id="sendBtn" type="button" aria-label="Send message" title="Send message"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.5 2.8 14.7 21c-.35.95-1.7.87-1.95-.12l-2.1-8.38L2.3 10.4c-.99-.25-1.07-1.6-.12-1.95L20.4 1.65c.8-.3 1.4.32 1.1 1.15Z" fill="currentColor"/><path d="m10.65 12.5 5-5" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+                    </div>
+                    <p class="safe-note"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 10V7a4 4 0 1 1 8 0v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M12 14v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Your data is safe with us</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        document.querySelectorAll('[data-prompt]').forEach(function (button) {
+            button.addEventListener('click', function () {
+                const input = document.getElementById('messageInput');
+                input.value = button.dataset.prompt;
+                input.focus();
+            });
+        });
+
+        const messageArea = document.getElementById('chatMessages');
+        const typingObserver = new MutationObserver(function (records) {
+            records.forEach(function (record) {
+                const elements = [];
+                if (record.target instanceof HTMLElement) elements.push(record.target);
+                record.addedNodes.forEach(function (node) {
+                    if (node instanceof HTMLElement) elements.push(node);
+                });
+                elements.forEach(function (element) {
+                    if (element.classList.contains('message')) {
+                        element.classList.toggle('is-typing', element.classList.contains('bot') && element.textContent.trim() === 'Thinking...');
+                    }
+                });
+            });
+        });
+        typingObserver.observe(messageArea, { childList: true, subtree: true });
+    </script>
+</body>
+</html>
